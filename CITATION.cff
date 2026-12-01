@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the associated article."
+title: "Beyond the Herd: STRIDE and simple baselines in a Prosper-calibrated lending marketplace simulator"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Nadhif-t/Beyond-herd-Stride"
+authors:
+  - {family-names: Tchagafo, given-names: Nazif}
+  - {family-names: Ez-zahout, given-names: Abderrahmane}
+  - {family-names: Ahiod, given-names: Belaid}
