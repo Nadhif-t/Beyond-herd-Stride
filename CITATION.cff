@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Beyond the Herd — Replication Package"
+message: "If you use this software, please cite the article and this package."
+type: software
+authors:
+  - family-names: Tchagafo
+    given-names: Nazif
+    email: ntchagafo@gmail.com
+  - family-names: Ez-zahout
+    given-names: Abderrahmane
+  - family-names: Ahiod
+    given-names: Belaid
+keywords:
+  - recommender systems
+  - marketplace lending
+  - herding
+  - credit rationing
+  - exposure fairness
+  - agent-based simulation
+  - reproducibility
+license: MIT
+repository-code: "https://github.com/Nadhif-t/Beyond-herd-Stride"
+references:
+  - type: article
+    title: "Beyond the Herd: When Does Exposure Redistribution Reduce Credit Rationing of First-Time Borrowers? STRIDE and Simple Baselines in a Prosper-Calibrated Lending Marketplace Simulator"
+    authors:
+      - family-names: Tchagafo
+        given-names: Nazif
+      - family-names: Ez-zahout
+        given-names: Abderrahmane
+      - family-names: Ahiod
+        given-names: Belaid
