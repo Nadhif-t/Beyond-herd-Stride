@@ -1,10 +1,7 @@
-# Beyond the Herd — Replication Package (manuscript-matched)
+# Beyond the Herd — Package
 
-Agent-based lending marketplace calibrated so that **STRIDE at w₃ = 0.20
-recovers the Table 4 operating band** (ΔNPSR ≈ +15–17 pp, ΔVolume ≈ −2 pp,
-incumbent funding ≈ 33 %).
 
-> N. Tchagafo, A. Ez-zahout, B. Ahiod — Beyond the Herd: When Does Exposure
+> Beyond the Herd: When Does Exposure
 > Redistribution Reduce Credit Rationing of First-Time Borrowers?
 
 ## Target numbers (manuscript Table 3 / 4)
