@@ -1,0 +1,23 @@
+{
+  "prosper": {
+    "tau": 1.18,
+    "w3": 0.20,
+    "lambda_pen": 0.10,
+    "c_ucb": 0.10,
+    "q_quota": 0.60,
+    "q_newquota": 0.80,
+    "exp_cap_mult": 5.0
+  },
+  "benchmark": {
+    "tau": 1.026,
+    "w3": 0.20,
+    "lambda_pen": 0.10,
+    "c_ucb": 0.10,
+    "q_quota": 0.60,
+    "q_newquota": 0.80,
+    "exp_cap_mult": 5.0
+  },
+  "tuning_rule": "maximise funded share of creditworthy first-time demand subject to funded volume >= 97% of Hybrid",
+  "tuning_seeds": [101, 102, 103, 104],
+  "reference": "Section 5.1 / Table 9"
+}

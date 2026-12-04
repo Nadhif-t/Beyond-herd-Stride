@@ -1,0 +1,24 @@
+{
+  "source_file": "data/raw/prosperLoanData.csv",
+  "sha256": "71c1c1931f65bc4d2e3a8f3603d865e074e327b2271590f3a06829197b9cce0f",
+  "sha256_expected": "71c1c1931f65bc4d2e3a8f3603d865e074e327b2271590f3a06829197b9cce0f",
+  "sha256_match": true,
+  "n_rows_file": 113937,
+  "n_resolved_window": 8676,
+  "n_first": 5645,
+  "n_repeat": 3031,
+  "share_first_time": 0.6506454587367451,
+  "default_first": 0.18441098317094773,
+  "default_repeat": 0.1372484328604421,
+  "ratio_first_repeat": 1.343629062478708,
+  "lgd": 0.63,
+  "window": "2009-07-01 .. 2011-02-28",
+  "term_months": 36,
+  "resolved_statuses": [
+    "Chargedoff",
+    "Completed",
+    "Defaulted"
+  ],
+  "ratio_ci_low": 1.2121129880744628,
+  "ratio_ci_high": 1.5022422361871905
+}

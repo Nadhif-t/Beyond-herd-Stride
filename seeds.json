@@ -1,0 +1,19 @@
+{
+  "calibration_tau": [900, 901, 902],
+  "hyperparameter_tuning": [101, 102, 103, 104],
+  "main_evaluation": {"start": 1, "end": 30},
+  "frontiers": {"start": 201, "end": 216, "benchmark_end": 206},
+  "scenarios": [301, 302, 303, 304, 305],
+  "global_sensitivity": {
+    "base": 400,
+    "draws": 24,
+    "reps_per_draw": 3,
+    "formula": "400 + 10*d + {0,1,2}"
+  },
+  "streams": {
+    "world": "(s, 0)",
+    "daily_choices": "(s, 1000+t)",
+    "svd_sketch": "(s, 5000+t)",
+    "expcap_batches": "(s, 7000+t)"
+  }
+}
