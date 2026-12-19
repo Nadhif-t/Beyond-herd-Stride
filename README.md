@@ -1,4 +1,4 @@
-# Beyond the Herd: replication package
+# Beyond the Herd: replication package (https://doi.org/10.5281/zenodo.25428990)
 
 Paper: *Beyond the Herd: When Does Exposure Redistribution Reduce Credit Rationing of First-Time Borrowers? STRIDE and Simple Baselines in a Prosper-Calibrated Lending Marketplace Simulator* (revised version).
 Everything reported in Tables 2-10 and Figs. 1-4 of the paper is regenerated from the files of this package. Tested with Python 3.12.3 (exact versions in `requirements.txt`).
