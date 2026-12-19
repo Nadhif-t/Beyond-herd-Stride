@@ -1,0 +1,18 @@
+{
+  "sha256": "3bccc872f6eb986a8b2ef57c25f14518074279fb09098d8c53689fd5469e6f16",
+  "n_resolved": 8676,
+  "n_first_time": 5645,
+  "n_repeat": 3031,
+  "share_first_time": 0.6506,
+  "default_first_time": 0.1844,
+  "default_repeat": 0.1372,
+  "ratio_first_over_repeat": 1.344,
+  "ratio_ci95": [
+    1.212,
+    1.495
+  ],
+  "lgd": 0.6291,
+  "n_defaults": 1457,
+  "loan_log_sd": 0.7554,
+  "unresolved_share_in_window": 0.0104
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it and the associated paper."
+title: "Replication package for 'Beyond the Herd: When Does Exposure Redistribution Reduce Credit Rationing of First-Time Borrowers? STRIDE and Simple Baselines in a Prosper-Calibrated Lending Marketplace Simulator'"
+version: "1.0.0"
+date-released: "2026-12-19"
+type: software
+license: MIT
+authors:
+  - family-names: "Tchagafo"
+    given-names: "Nazif"
+    affiliation: "Computer Science and Telecommunications Research Laboratory, Faculty of Science, Mohammed V University in Rabat, Rabat, Morocco"
+  - family-names: "Ez-zahout"
+    given-names: "Abderrahmane"
+    affiliation: "Laboratory of Intelligence Processing Systems, Faculty of Science, Mohammed V University in Rabat, Rabat, Morocco"
+  - family-names: "Ahiod"
+    given-names: "Belaid"
+    affiliation: "Computer Science and Telecommunications Research Laboratory, Faculty of Science, Mohammed V University in Rabat, Rabat, Morocco"
+keywords:
+  - recommender systems
+  - marketplace lending
+  - herding
+  - credit rationing
+  - exposure fairness
+  - reproducibility
+  - simulation

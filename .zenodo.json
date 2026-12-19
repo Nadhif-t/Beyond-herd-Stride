@@ -1,0 +1,16 @@
+{
+  "title": "Replication package for \"Beyond the Herd: When Does Exposure Redistribution Reduce Credit Rationing of First-Time Borrowers? STRIDE and Simple Baselines in a Prosper-Calibrated Lending Marketplace Simulator\"",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-19",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {"name": "Tchagafo, Nazif", "affiliation": "Computer Science and Telecommunications Research Laboratory, Faculty of Science, Mohammed V University in Rabat, Rabat, Morocco"},
+    {"name": "Ez-zahout, Abderrahmane", "affiliation": "Laboratory of Intelligence Processing Systems, Faculty of Science, Mohammed V University in Rabat, Rabat, Morocco"},
+    {"name": "Ahiod, Belaid", "affiliation": "Computer Science and Telecommunications Research Laboratory, Faculty of Science, Mohammed V University in Rabat, Rabat, Morocco"}
+  ],
+  "description": "<p>Simulator, calibration and preprocessing scripts, evaluation code, exact tuning grids and selected configurations, calibrated cell counts and default estimates, per-replication outcomes of all 3,002 simulation runs, derived tables and figures, environment specification and tested commands for the study of exposure redistribution in a Prosper-calibrated lending marketplace simulator (STRIDE and simple baselines). The raw Prosper loan file is not redistributed; its SHA-256 checksum is given in the README.</p><p>Run <code>python make_tables.py</code> and <code>python make_paper_assets.py</code> to regenerate every table and figure from the shipped cache; <code>python run_all.py --mode all</code> reruns the simulations (about three hours on one core).</p>",
+  "keywords": ["recommender systems", "marketplace lending", "herding", "credit rationing", "exposure fairness", "reproducibility", "simulation"],
+  "language": "eng"
+}
