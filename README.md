@@ -1,4 +1,4 @@
-# Beyond the Herd: replication package (https://doi.org/10.5281/zenodo.25428990)
+# Beyond the Herd: replication package (all versions: https://doi.org/10.5281/zenodo.25428989)
 
 Paper: *Beyond the Herd: When Does Exposure Redistribution Reduce Credit Rationing of First-Time Borrowers? STRIDE and Simple Baselines in a Prosper-Calibrated Lending Marketplace Simulator* (revised version).
 Everything reported in Tables 2-10 and Figs. 1-4 of the paper is regenerated from the files of this package. Tested with Python 3.12.3 (exact versions in `requirements.txt`).
@@ -64,7 +64,7 @@ To rebuild from scratch, delete `results/cache.jsonl` (and reset the `tau` entri
 * Capital scarcity `tau` is found by bisection so that Hybrid funds about 55% of listed volume (seeds 900-902).
 * Tuning: one rule for all families (maximise the funded share of creditworthy first-time demand subject to funded volume of at least 95% of Hybrid; four tuning seeds). The 95% floor replaces the 97% of the earlier manuscript (see the paper, Section 5.1).
 * Main evaluation: 30 paired replications; frontiers: 16 replications (6 for the benchmark); scenarios: 5 per scenario; global draws: 3 per draw; mechanisms: 10; calibration uncertainty: 16; validation of the volume constraint: 10.
-* Seed sets and random streams: `tuned.json` (`seed_mapping`) and Table 11 of the paper.
+* Seed sets and random streams: `tuned.json` (`seed_mapping`) and Table 11 of the paper. The seed sets are disjoint except for the global-sensitivity set (seeds 400 + 10d + {0, 1, 2}, d = 0-23), which includes seeds 501, 502 and 510 (also mechanism seeds) and 601, 602, 610, 611 and 612 (also calibration-uncertainty seeds); see Section 5.1 of the paper.
 
 ## Notes for readers
 
@@ -73,6 +73,8 @@ To rebuild from scratch, delete `results/cache.jsonl` (and reset the `tau` entri
 
 ## How to cite and licence
 
-The code and derived files are released under the MIT licence (`LICENSE`). Citation metadata are in `CITATION.cff` and `.zenodo.json`. The raw Prosper loan file is not part of this package and remains under its own terms. DOI of this version: to be added at deposit.
+The code and derived files are released under the MIT licence (`LICENSE`). Citation metadata are in `CITATION.cff` and `.zenodo.json`. The raw Prosper loan file is not part of this package and remains under its own terms.
+
+Archived on Zenodo. DOI of all versions (always resolves to the latest version): https://doi.org/10.5281/zenodo.25428989. The DOI of each specific version is given on its Zenodo record (Versions panel); the version used for the paper is the one cited in its Availability section.
 
 `checksums.sha256` lists the SHA-256 of every file of the package (`sha256sum -c checksums.sha256`).
