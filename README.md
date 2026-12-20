@@ -76,5 +76,3 @@ To rebuild from scratch, delete `results/cache.jsonl` (and reset the `tau` entri
 The code and derived files are released under the MIT licence (`LICENSE`). Citation metadata are in `CITATION.cff` and `.zenodo.json`. The raw Prosper loan file is not part of this package and remains under its own terms.
 
 Archived on Zenodo. DOI of all versions (always resolves to the latest version): https://doi.org/10.5281/zenodo.25428989. The DOI of each specific version is given on its Zenodo record (Versions panel); the version used for the paper is the one cited in its Availability section.
-
-`checksums.sha256` lists the SHA-256 of every file of the package (`sha256sum -c checksums.sha256`).
