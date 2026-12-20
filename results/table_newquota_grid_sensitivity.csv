@@ -1,0 +1,3 @@
+target_volume,point_diff,stride_value,interp_value,bracket_lo,bracket_hi,vol_lo,vol_hi,crossings,volume_mismatch,n_boot,discarded_resamples,interp_rms_error,interp_max_error,valid,ci95_low,ci95_high,verdict,verdict_check,grid
+51.382,3.797,54.712,50.915,0.8,0.7,49.353,51.437,1,0.055,2000,0,0.323,0.596,True,2.919,4.581,different,different,dense (10 points)
+51.382,3.46,54.712,51.252,0.8,0.6,49.353,52.773,1,1.391,2000,0,0.404,0.736,True,2.878,4.092,different,different,coarse (5 points)

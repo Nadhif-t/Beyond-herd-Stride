@@ -1,0 +1,42 @@
+{
+  "sim_moments": {
+    "share_first": 65.25657720628693,
+    "pd_first": 18.47404059022888,
+    "pd_rep": 13.792301885932536,
+    "ratio": 1.3394457823658488,
+    "cap_hit": 0.0,
+    "sd_log_tickets": 0.7209561112406604,
+    "dcell_first": 18.485263423702943,
+    "dcell_rep": 13.763626890807817
+  },
+  "creditworthy_scenarios": {
+    "Reference": {
+      "hybrid": 90.46126109357002,
+      "stride": 94.69940648971446
+    },
+    "Creditworthy PD<=10%": {
+      "hybrid": 96.55970503330668,
+      "stride": 97.94006337578882
+    },
+    "Creditworthy PD<=20%": {
+      "hybrid": 76.41389453336996,
+      "stride": 82.67332793511734
+    }
+  },
+  "global": {
+    "n_valid": 24,
+    "dSTRIDE_min": 3.765,
+    "dSTRIDE_max": 22.996,
+    "dSTRIDE_mean": 8.725625,
+    "eqvol_mean": 1.3910833333333332,
+    "eqvol_min": -0.755,
+    "eqvol_max": 5.209,
+    "eqvol_within2": 62.5,
+    "eqvol_pos": 79.16666666666666,
+    "eqvol_p": 0.0003729759070213554,
+    "uni_mean": -0.36274999999999996,
+    "uni_nonpos": 75.0,
+    "uni_p": 0.0036025282055313973,
+    "dvol_mean": -3.5169999999999995
+  }
+}

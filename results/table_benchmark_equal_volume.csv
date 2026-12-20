@@ -1,0 +1,2 @@
+target_volume,point_diff,stride_value,interp_value,bracket_lo,bracket_hi,vol_lo,vol_hi,crossings,volume_mismatch,n_boot,discarded_resamples,interp_rms_error,interp_max_error,valid,ci95_low,ci95_high,verdict,verdict_check
+48.6,-1.089,78.858,79.947,0.05,0.1,47.548,50.329,1,1.052,2000,3,26.178,41.952,True,-1.747,26.361,unresolved,unresolved

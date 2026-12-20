@@ -1,0 +1,22 @@
+{
+  "hybrid": {
+    "NPSR": 48.10295484048414,
+    "solvent_new_funded": 88.27786924364764,
+    "funded_volume": 53.832697726610895,
+    "incumbents_funded": 68.86027896812696,
+    "net_return": 6.3324467775364,
+    "loss_rate": 6.656326903948338,
+    "idle_capital": 4.7745841193456,
+    "exposure_gini": 0.6566517095298785
+  },
+  "stride": {
+    "NPSR": 54.79720653558311,
+    "solvent_new_funded": 93.25556298902254,
+    "funded_volume": 51.47036596533628,
+    "incumbents_funded": 49.257059220857634,
+    "net_return": 5.595151850627418,
+    "loss_rate": 6.631052673034241,
+    "idle_capital": 5.656929107459145,
+    "exposure_gini": 0.6722815384383419
+  }
+}

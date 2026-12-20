@@ -1,0 +1,13 @@
+target_volume,point_diff,stride_value,interp_value,bracket_lo,bracket_hi,vol_lo,vol_hi,crossings,volume_mismatch,n_boot,discarded_resamples,interp_rms_error,interp_max_error,valid,ci95_low,ci95_high,verdict,verdict_check,comparator,metric
+51.382,0.716,54.712,53.996,0.075,0.05,51.15,51.762,1,0.232,2000,0,0.829,2.0,True,-0.205,1.357,similar,unresolved,PopPenalty,NPSR
+51.382,0.297,93.441,93.145,0.075,0.05,51.15,51.762,1,0.232,2000,0,0.963,2.287,True,-0.613,0.88,similar,similar,PopPenalty,solvent_new_funded
+51.382,-1.636,49.275,50.911,0.075,0.05,51.15,51.762,1,0.232,2000,0,1.945,4.922,True,-3.2,0.432,unresolved,unresolved,PopPenalty,incumbents_funded
+51.382,0.451,54.712,54.261,0.1,0.05,49.42,51.689,1,0.307,2000,0,2.012,2.863,True,-0.033,0.864,similar,similar,UCB,NPSR
+51.382,0.54,93.441,92.901,0.1,0.05,49.42,51.689,1,0.307,2000,0,2.187,3.301,True,0.175,0.859,similar,similar,UCB,solvent_new_funded
+51.382,-1.309,49.275,50.584,0.1,0.05,49.42,51.689,1,0.307,2000,0,4.646,7.186,True,-2.314,-0.218,unresolved,unresolved,UCB,incumbents_funded
+51.382,3.797,54.712,50.915,0.8,0.7,49.353,51.437,1,0.055,2000,0,0.323,0.596,True,2.919,4.581,different,different,NewQuota,NPSR
+51.382,3.238,93.441,90.203,0.8,0.7,49.353,51.437,1,0.055,2000,0,0.278,0.694,True,2.363,4.048,different,different,NewQuota,solvent_new_funded
+51.382,-8.427,49.275,57.702,0.8,0.7,49.353,51.437,1,0.055,2000,0,0.808,1.921,True,-10.12,-6.569,different,different,NewQuota,incumbents_funded
+51.382,0.065,54.712,54.647,0.15,0.1,51.225,51.986,1,0.157,2000,0,1.062,1.591,True,-0.559,0.726,similar,similar,STRIDE_uniform,NPSR
+51.382,-0.042,93.441,93.483,0.15,0.1,51.225,51.986,1,0.157,2000,0,0.934,1.818,True,-0.515,0.511,similar,similar,STRIDE_uniform,solvent_new_funded
+51.382,-0.185,49.275,49.46,0.15,0.1,51.225,51.986,1,0.157,2000,0,2.218,3.552,True,-1.725,1.155,similar,unresolved,STRIDE_uniform,incumbents_funded

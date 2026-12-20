@@ -1,0 +1,5 @@
+policy,share_first_of_listings,imp_share_first,imp_young_share_first,imp_per_first,imp_per_inc,imp_young_per_first,imp_young_per_inc
+Hybrid,65.31,65.34,64.25,285.81,285.61,224.44,235.22
+STRIDE,65.31,75.83,73.81,329.66,197.8,256.55,171.41
+PopPenalty,65.31,72.87,71.38,317.59,222.67,247.0,186.48
+STRIDE_oracle,65.31,69.43,68.83,303.3,251.61,241.21,205.78

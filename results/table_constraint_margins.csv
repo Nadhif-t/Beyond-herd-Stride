@@ -1,0 +1,4 @@
+seed_set,n,volume_ratio_mean,ratio_ci_low,ratio_ci_high,margin_to_95pct_floor,share_reps_below_floor
+tuning,4,95.01,94.47,95.63,0.01,50.0
+validation,10,95.82,94.67,96.76,0.82,20.0
+evaluation (main),30,95.63,95.17,96.08,0.63,36.67
